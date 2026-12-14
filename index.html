@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>现代材料分析与原理 · 学习网站</title>
-<meta name="description" content="现代材料分析与原理课程学习网站：19 篇万字课件讲解稿、522 页逐张图文对照，三大模块：光刻工艺、传感与生物、电学测量仪器。">
+<meta name="description" content="现代材料分析与原理课程学习网站：24 篇万字课件讲解稿、674 页逐张图文对照，四大模块：光刻工艺、传感与生物、电学测量仪器、显微与表面表征。">
 <meta property="og:title" content="现代材料分析与原理 · 学习网站">
-<meta property="og:description" content="19 篇万字课件讲解稿、522 页逐张图文对照，三大模块：光刻工艺、传感与生物、电学测量仪器。">
+<meta property="og:description" content="24 篇万字课件讲解稿、674 页逐张图文对照，四大模块：光刻工艺、传感与生物、电学测量仪器、显微与表面表征。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kinghihido.github.io/materials-analysis-learning-site/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101418'/%3E%3Crect x='12' y='16' width='40' height='12' rx='4' fill='%231d252d' stroke='%232b353f'/%3E%3Crect x='24' y='20' width='6' height='4' fill='%23a78bfa'/%3E%3Crect x='36' y='20' width='6' height='4' fill='%23a78bfa'/%3E%3Crect x='14' y='36' width='36' height='3' rx='1.5' fill='%236ea8fe'/%3E%3Cellipse cx='32' cy='47' rx='20' ry='8' fill='%232b3a4d' stroke='%236ea8fe' stroke-opacity='.6'/%3E%3C/svg%3E">
@@ -138,7 +138,7 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
 .card-body h3{font-size:17px; font-weight:700; letter-spacing:.01em;}
 .card-body .card-en{font-size:12px; color:var(--gcol, var(--violet)); font-weight:600; letter-spacing:.02em;}
 .card-desc{font-size:13px; color:var(--ink-dim); line-height:1.65; margin-top:6px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
-.module.photo{--gcol:var(--violet);} .module.bio{--gcol:var(--ok);} .module.elec{--gcol:var(--blue);}
+.module.photo{--gcol:var(--violet);} .module.bio{--gcol:var(--ok);} .module.elec{--gcol:var(--blue);} .module.mic{--gcol:var(--amber);}
 
 /* ===== 页脚 ===== */
 .sitefoot{border-top:1px solid var(--line); background:var(--bg2); padding:34px 22px 44px; margin-top:20px;}
@@ -376,6 +376,7 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
     <button type="button" data-goto="photo">光刻工艺</button>
     <button type="button" data-goto="bio">传感与生物</button>
     <button type="button" data-goto="elec">电学测量仪器</button>
+    <button type="button" data-goto="mic">显微与表面表征</button>
   </nav>
   <div class="top-stat" id="topStat"></div>
 </header>
@@ -427,7 +428,7 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
         <div class="hero-text hero-anim d2">
           <div class="kicker">Modern Materials Analysis and Principles</div>
           <h1>现代材料分析与<span class="accent">原理</span></h1>
-          <p class="hero-sub">19 篇万字课件讲解稿 · 522 页逐张图文对照 · 三大知识模块</p>
+          <p class="hero-sub">24 篇万字课件讲解稿 · 674 页逐张图文对照 · 四大知识模块</p>
         </div>
         <div class="hero-stats hero-anim d3" id="heroStats"></div>
         <div class="hero-search hero-anim d4">
@@ -441,14 +442,15 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
       <section class="module photo" id="m-photo"><div class="mod-head"><div class="mod-num">01</div><div><h2>光刻工艺</h2><div class="mod-en">Fabrication & Patterning</div></div><div class="mod-count"><b>6</b> 篇 · <b>135</b> 页</div></div><p class="mod-desc">从「用光把图形写到衬底上」出发：光刻、刻蚀、蒸发与溅射、印刷、软光刻、硅烷与硫醇，覆盖从图形化到表面修饰的完整工艺链。</p><div class="card-grid"><a class="card" href="#/art/photolithography"><div class="card-cover"><img src="assets/pages/photolithography/p001.jpg" alt="光刻 课件封面" loading="lazy"><div class="card-badges"><span class="badge">19 页</span></div></div><div class="card-body"><h3>光刻</h3><div class="card-en">Photolithography</div><p class="card-desc">从掩模版到硅片：旋涂、曝光、显影八步流程，正胶负胶原理与 AZ5214、SU-8 两种代表胶全解析。</p></div></a><a class="card" href="#/art/etching"><div class="card-cover"><img src="assets/pages/etching/p001.jpg" alt="刻蚀 课件封面" loading="lazy"><div class="card-badges"><span class="badge">33 页</span></div></div><div class="card-body"><h3>刻蚀</h3><div class="card-en">Etching</div><p class="card-desc">从湿法刻蚀配比到 RIE 各向异性与选择比，串起去什么、用什么去的刻蚀工程框架。</p></div></a><a class="card" href="#/art/evaporation_sputtering"><div class="card-cover"><img src="assets/pages/evaporation_sputtering/p001.jpg" alt="蒸发与溅射 课件封面" loading="lazy"><div class="card-badges"><span class="badge">12 页</span></div></div><div class="card-body"><h3>蒸发与溅射</h3><div class="card-en">Evaporation & Sputtering</div><p class="card-desc">电子束蒸发、坩埚水冷与溅射级联碰撞，讲薄膜如何在真空里镀到衬底上。</p></div></a><a class="card" href="#/art/printing"><div class="card-cover"><img src="assets/pages/printing/p001.jpg" alt="印刷工艺 课件封面" loading="lazy"><div class="card-badges"><span class="badge">28 页</span></div></div><div class="card-body"><h3>印刷工艺</h3><div class="card-en">Printing</div><p class="card-desc">卷对卷金属电极，丝网、柔版、凹版与喷墨四种印刷的分工边界与选型逻辑。</p></div></a><a class="card" href="#/art/soft_lithography"><div class="card-cover"><img src="assets/pages/soft_lithography/p001.jpg" alt="软光刻 课件封面" loading="lazy"><div class="card-badges"><span class="badge">37 页</span></div></div><div class="card-body"><h3>软光刻</h3><div class="card-en">Soft Lithography</div><p class="card-desc">PDMS 印章、MIMIC、REM 与微转移成型，软光刻如何低成本复制微纳图案。</p></div></a><a class="card" href="#/art/silane_thiol"><div class="card-cover"><img src="assets/pages/silane_thiol/p001.jpg" alt="硅烷与硫醇 课件封面" loading="lazy"><div class="card-badges"><span class="badge">6 页</span></div></div><div class="card-body"><h3>硅烷与硫醇</h3><div class="card-en">Silane & Thiol</div><p class="card-desc">从硅烷偶联四段结构与湿法/干法成膜，到硫醇在金表面自组装修饰 AFM 探针。</p></div></a></div></section>
 <section class="module bio" id="m-bio"><div class="mod-head"><div class="mod-num">02</div><div><h2>传感与生物</h2><div class="mod-en">Sensors & Bioreceptors</div></div><div class="mod-count"><b>3</b> 篇 · <b>72</b> 页</div></div><p class="mod-desc">把「分子来了」翻译成可测的信号：化学传感器、电化学传感器、生物受体，掌握三大识别与信号转导原理。</p><div class="card-grid"><a class="card" href="#/art/chemical_sensors"><div class="card-cover"><img src="assets/pages/chemical_sensors/p001.jpg" alt="化学传感器 课件封面" loading="lazy"><div class="card-badges"><span class="badge">15 页</span></div></div><div class="card-body"><h3>化学传感器</h3><div class="card-en">Chemical Sensors</div><p class="card-desc">从 SMU 与参数分析仪讲起，串起有机晶体管与气体、电解质栅控、离子敏感、电荷调制四类传感器。</p></div></a><a class="card" href="#/art/electrochemical_sensors"><div class="card-cover"><img src="assets/pages/electrochemical_sensors/p001.jpg" alt="电化学传感器 课件封面" loading="lazy"><div class="card-badges"><span class="badge">14 页</span></div></div><div class="card-body"><h3>电化学传感器</h3><div class="card-en">Electrochemical Sensors</div><p class="card-desc">从恒电位仪与三电极体系出发，串起固定化、电极材料家族、四种直流读出与亲和力传感和 EIS 阻抗谱。</p></div></a><a class="card" href="#/art/bioreceptors"><div class="card-cover"><img src="assets/pages/bioreceptors/p001.jpg" alt="生物受体 课件封面" loading="lazy"><div class="card-badges"><span class="badge">43 页</span></div></div><div class="card-body"><h3>生物受体</h3><div class="card-en">Bioreceptors</div><p class="card-desc">串起酶、抗体—抗原、核酸识别，经锁钥、诱导契合、夹心 ELISA 到 PCR 热循环与荧光测序。</p></div></a></div></section>
 <section class="module elec" id="m-elec"><div class="mod-head"><div class="mod-num">03</div><div><h2>电学测量仪器</h2><div class="mod-en">Electrical Measurement Instruments</div></div><div class="mod-count"><b>11</b> 篇 · <b>324</b> 页</div></div><p class="mod-desc">认识实验室里的「电学五官」：从电源、信号源到万用表、示波器、频谱与网络分析仪，把每一台仪器放进同一条可验证的测量链。</p><div class="card-grid"><a class="card" href="#/art/electrical_instruments"><div class="card-cover"><img src="assets/pages/electrical_instruments/p001.jpg" alt="电学仪器 课件封面" loading="lazy"><div class="card-badges"><span class="badge">9 页</span></div></div><div class="card-body"><h3>电学仪器</h3><div class="card-en">Electrical Instruments</div><p class="card-desc">巡礼万用表、示波器、网络分析仪、LCR、电源、信号源、SMU 与恒电位仪八类电学仪器的分工与选型。</p></div></a><a class="card" href="#/art/measurement_theory"><div class="card-cover"><img src="assets/pages/measurement_theory/p001.jpg" alt="测量理论 课件封面" loading="lazy"><div class="card-badges"><span class="badge">39 页</span></div></div><div class="card-body"><h3>测量理论</h3><div class="card-en">Measurement Theory</div><p class="card-desc">从峰值、RMS、平均值与谐波分解，到分贝、负载效应、带宽与上升时间，讲清仪表链路如何加工被测信号。</p></div></a><a class="card" href="#/art/multimeters"><div class="card-cover"><img src="assets/pages/multimeters/p001.jpg" alt="万用表 课件封面" loading="lazy"><div class="card-badges"><span class="badge">18 页</span></div></div><div class="card-body"><h3>万用表</h3><div class="card-en">Multimeters</div><p class="card-desc">从电压表电流表欧姆表的改装与加载误差，到平均响应/真有效值、四线开尔文测阻和规格书误差解读。</p></div></a><a class="card" href="#/art/signal_sources"><div class="card-cover"><img src="assets/pages/signal_sources/p001.jpg" alt="信号源 课件封面" loading="lazy"><div class="card-badges"><span class="badge">25 页</span></div></div><div class="card-body"><h3>信号源</h3><div class="card-en">Signal Sources</div><p class="card-desc">从理想源串内阻的电路模型与阻抗匹配，到正弦源、函数发生器、AWG、脉冲源与射频源五类仪器的选型。</p></div></a><a class="card" href="#/art/oscilloscopes"><div class="card-cover"><img src="assets/pages/oscilloscopes/p001.jpg" alt="示波器 课件封面" loading="lazy"><div class="card-badges"><span class="badge">60 页</span></div></div><div class="card-body"><h3>示波器</h3><div class="card-en">Oscilloscopes</div><p class="card-desc">从模拟垂直放大与锯齿时基，到数字采样、奈奎斯特、触发与探头补偿，讲透示波器指标与波形判读。</p></div></a><a class="card" href="#/art/oscilloscope_measurement"><div class="card-cover"><img src="assets/pages/oscilloscope_measurement/p001.jpg" alt="示波器测量 课件封面" loading="lazy"><div class="card-badges"><span class="badge">51 页</span></div></div><div class="card-body"><h3>示波器测量</h3><div class="card-en">Oscilloscope Measurement</div><p class="card-desc">从正弦读屏、增益分贝、相位李萨如图，到频响扫频、FFT 谐波与同轴传输线反射，系统讲示波器测量方法。</p></div></a><a class="card" href="#/art/power_supplies"><div class="card-cover"><img src="assets/pages/power_supplies/p001.jpg" alt="电源 课件封面" loading="lazy"><div class="card-badges"><span class="badge">16 页</span></div></div><div class="card-body"><h3>电源</h3><div class="card-en">Power Supplies</div><p class="card-desc">从市电变压整流滤波稳压到直流，讲清 CV/CC 自动切换、远端采样补线损与负载/线性调整率规格解读。</p></div></a><a class="card" href="#/art/electronic_counters"><div class="card-cover"><img src="assets/pages/electronic_counters/p001.jpg" alt="电子计数器 课件封面" loading="lazy"><div class="card-badges"><span class="badge">19 页</span></div></div><div class="card-body"><h3>电子计数器</h3><div class="card-en">Electronic Counters</div><p class="card-desc">从闸门数周期的 ±1 误差说起，讲分频、周期模式、倒数计数、通用参数测量与时基 ppm 稳定度。</p></div></a><a class="card" href="#/art/spectrum_network_analyzers"><div class="card-cover"><img src="assets/pages/spectrum_network_analyzers/p001.jpg" alt="频谱与网络分析仪 课件封面" loading="lazy"><div class="card-badges"><span class="badge">42 页</span></div></div><div class="card-body"><h3>频谱与网络分析仪</h3><div class="card-en">Spectrum & Network Analyzers</div><p class="card-desc">从超外差扫频频谱仪（RBW/VBW、谐波与调幅测量）到网络分析仪 S 参数、失真度仪与射频功率计。</p></div></a><a class="card" href="#/art/measurement_circuits"><div class="card-cover"><img src="assets/pages/measurement_circuits/p001.jpg" alt="电子测量电路 课件封面" loading="lazy"><div class="card-badges"><span class="badge">36 页</span></div></div><div class="card-body"><h3>电子测量电路</h3><div class="card-en">Circuits for Electronic Measurements</div><p class="card-desc">从输入输出电阻、电桥与一阶电路阶跃响应，到分压器/T 型衰减器、功率分配器与高低通滤波器设计。</p></div></a><a class="card" href="#/art/instruments_overview"><div class="card-cover"><img src="assets/pages/instruments_overview/p001.jpg" alt="电学测量仪器 · 总览串联 课件封面" loading="lazy"><div class="card-badges"><span class="badge">9 页</span><span class="badge ov">总览串联</span></div></div><div class="card-body"><h3>电学测量仪器 · 总览串联</h3><div class="card-en">Instruments Overview</div><p class="card-desc">串联万用表、示波器、网络分析仪、LCR、电源、信号源、源表、参数分析仪与恒电位仪九类仪器的选型与测量思维。</p></div></a></div></section>
+<section class="module mic" id="m-mic"><div class="mod-head"><div class="mod-num">04</div><div><h2>显微与表面表征</h2><div class="mod-en">Microscopy &amp; Surface Characterization</div></div><div class="mod-count"><b>5</b> 篇 · <b>143</b> 页</div></div><p class="mod-desc">五种「看」微观世界的手段：光学显微镜、扫描电镜与 FIB、透射电镜、原子力显微镜，再以接触角度量表面润湿，串起显微成像与表面表征的核心原理。</p><div class="card-grid"><a class="card" href="#/art/optical_microscopy"><div class="card-cover"><img src="assets/pages/optical_microscopy/p001.jpg" alt="光学显微镜 课件封面" loading="lazy"><div class="card-badges"><span class="badge">30 页</span></div></div><div class="card-body"><h3>光学显微镜</h3><div class="card-en">Optical Microscope</div><p class="card-desc">从明场、暗场到荧光与共聚焦，讲清显微镜光路、分辨率极限与生物样品成像。</p></div></a><a class="card" href="#/art/sem_esem_fib"><div class="card-cover"><img src="assets/pages/sem_esem_fib/p001.jpg" alt="扫描电镜、ESEM、FIB 与电子束 课件封面" loading="lazy"><div class="card-badges"><span class="badge">30 页</span></div></div><div class="card-body"><h3>扫描电镜、ESEM、FIB 与电子束</h3><div class="card-en">SEM · ESEM · FIB · E-Beam</div><p class="card-desc">从二次电子成像到镓离子铣削与沉积，看 SEM、ESEM、FIB 与电子束直写如何分工。</p></div></a><a class="card" href="#/art/afm"><div class="card-cover"><img src="assets/pages/afm/p001.jpg" alt="原子力显微镜 课件封面" loading="lazy"><div class="card-badges"><span class="badge">30 页</span></div></div><div class="card-body"><h3>原子力显微镜</h3><div class="card-en">Atomic Force Microscope</div><p class="card-desc">从悬臂与激光偏转到接触、非接触、轻敲三模式，再到碳纳米管针尖与纳米光刻。</p></div></a><a class="card" href="#/art/tem"><div class="card-cover"><img src="assets/pages/tem/p001.jpg" alt="透射电镜 课件封面" loading="lazy"><div class="card-badges"><span class="badge">39 页</span></div></div><div class="card-body"><h3>透射电镜</h3><div class="card-en">Transmission Electron Microscope</div><p class="card-desc">从电子枪与电磁透镜到明暗场、HRTEM 与选区衍射，透视材料内部的晶体结构。</p></div></a><a class="card" href="#/art/contact_angle"><div class="card-cover"><img src="assets/pages/contact_angle/p001.jpg" alt="接触角 课件封面" loading="lazy"><div class="card-badges"><span class="badge">14 页</span></div></div><div class="card-body"><h3>接触角</h3><div class="card-en">Contact Angle</div><p class="card-desc">从杨氏方程到前进角、后退角与滞后，再以电润湿看表面润湿性的测量与调控。</p></div></a></div></section>
     </div>
 
     <footer class="sitefoot">
       <div class="wrap">
         <span class="tag">About this site</span>
         <h4>关于本站</h4>
-        <p>本学习网站围绕《现代材料分析与原理》课程的 19 份课件 PDF 与配套万字中文讲解稿构建：每一页讲解文字均与课件原始页面一一对应，页面图由 PDF 逐页渲染，未使用任何生成图片或虚构数值。正文关键名词首次出现处以「中文（English）」对照。课件中的具体设备参数、转速、温度、时间与安全要求，一律以培训后的现场 SOP 与 MSDS 为准，本站内容仅用于理解原理。</p>
-        <p>配套源文件位于课程目录：19 份「Lecture …」课件 PDF + 19 份「课件_万字讲解稿.md」+ 1 份《第二批_电学测量仪器概览_万字讲解稿.md》（本站首页电学模块的「总览串联」篇）。</p>
+        <p>本学习网站围绕《现代材料分析与原理》课程的 24 份课件 PDF 与配套万字中文讲解稿构建：每一页讲解文字均与课件原始页面一一对应，页面图由 PDF 逐页渲染，未使用任何生成图片或虚构数值。正文关键名词首次出现处以「中文（English）」对照。课件中的具体设备参数、转速、温度、时间与安全要求，一律以培训后的现场 SOP 与 MSDS 为准，本站内容仅用于理解原理。</p>
+        <p>配套源文件位于课程目录：24 份「Lecture …」课件 PDF + 23 份「课件_万字讲解稿.md」+ 1 份《第二批_电学测量仪器概览_万字讲解稿.md》（本站首页电学模块的「总览串联」篇）。</p>
       </div>
     </footer>
   </section>
@@ -2500,7 +2502,8 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
   var GROUPS = {
     photo:{cn:"光刻工艺", en:"Fabrication & Patterning"},
     bio:{cn:"传感与生物", en:"Sensors & Bioreceptors"},
-    elec:{cn:"电学测量仪器", en:"Electrical Measurement Instruments"}
+    elec:{cn:"电学测量仪器", en:"Electrical Measurement Instruments"},
+    mic:{cn:"显微与表面表征", en:"Microscopy & Surface Characterization"}
   };
   var home = document.getElementById("view-home");
   var artView = document.getElementById("view-article");
@@ -2520,7 +2523,7 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
   function groupOf(sec){ return sec.getAttribute("data-group"); }
   function setGroupColor(sec){
     var g = groupOf(sec);
-    var color = g==="bio" ? "var(--ok)" : g==="elec" ? "var(--blue)" : "var(--violet)";
+    var color = g==="bio" ? "var(--ok)" : g==="elec" ? "var(--blue)" : g==="mic" ? "var(--amber)" : "var(--violet)";
     artView.style.setProperty("--gcol", color);
   }
   function num(s){ return parseInt(s,10)||0; }
@@ -2534,7 +2537,7 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
       '<div class="stat"><b class="vi">' + n + '</b>篇课件精讲</div>' +
       (ov ? '<div class="stat"><b class="am">' + ov + '</b>篇总览串联</div>' : '') +
       '<div class="stat"><b class="bl">' + pages + '</b>页逐张对照</div>' +
-      '<div class="stat"><b class="og">3</b>大知识模块</div>';
+      '<div class="stat"><b class="og">4</b>大知识模块</div>';
     $("heroStats").innerHTML = html;
     $("topStat").innerHTML = '<b>' + n + '</b> 篇 · <b>' + pages + '</b> 页';
   }
@@ -2886,6 +2889,15 @@ body.ready .d1{animation-delay:.05s;} body.ready .d2{animation-delay:.16s;} body
   else activate();
 })();
 </script>
+<style>
+#jdc-home{position:fixed;left:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:#a78bfa;color:#101418;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.16);z-index:90;transition:transform .18s ease,filter .18s ease,box-shadow .18s ease;text-decoration:none}
+#jdc-home:hover{transform:translateY(-2px);filter:brightness(1.1);box-shadow:0 10px 24px rgba(0,0,0,.34),inset 0 0 0 1px rgba(255,255,255,.22)}
+#jdc-home:active{transform:scale(.94)}
+#jdc-home:focus-visible{outline:2px solid #101418;outline-offset:3px}
+#jdc-home svg{width:20px;height:20px;display:block}
+@media print{#jdc-home{display:none}}
+</style>
+<a id="jdc-home" href="https://kinghihido.github.io/jidacheng/" title="返回集大成者 · 个人档案总台" aria-label="返回集大成者 · 个人档案总台"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M10 20v-5h4v5"/></svg></a>
 </body>
 </html>
 
